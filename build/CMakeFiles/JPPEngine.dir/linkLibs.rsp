@@ -1,0 +1,1 @@
+  -L"C:/Users/jhnvt/Dropbox/backups/UFPB/Projetos_Pessoais/SDL2-Engine/SDL2/lib/x86"  -lSDL2main -lSDL2 -lSDL2_image -lSDL2_mixer -lSDL2_ttf -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 

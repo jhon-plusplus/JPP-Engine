@@ -1,0 +1,3 @@
+C:/Users/jhnvt/Dropbox/backups/UFPB/Projetos_Pessoais/SDL2-Engine/build/CMakeFiles/JPPEngine.dir
+C:/Users/jhnvt/Dropbox/backups/UFPB/Projetos_Pessoais/SDL2-Engine/build/CMakeFiles/edit_cache.dir
+C:/Users/jhnvt/Dropbox/backups/UFPB/Projetos_Pessoais/SDL2-Engine/build/CMakeFiles/rebuild_cache.dir
